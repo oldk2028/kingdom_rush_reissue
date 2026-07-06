@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<array>
+		<dict>
+			<key>id</key>
+			<string>11</string>
+			<key>blueStrTop</key>
+			<string>地下入口</string>
+			<key>blackStr1</key>
+			<string>将军，前线侦察兵发现敌人正从地下通道集结。
+
+这里的地形狭窄而复杂，蜥蜴人会从多个入口冲出，试图突破我们的防线。
+
+守住道路，阻止敌人进入王国腹地。</string>
+			<key>blackStr2</key>
+			<string>用你卓越的能力去挑战敌人最精良的部队！</string>
+			<key>blackStr3</key>
+			<string>钢铁模式将测试你的耐久能力。</string>
+			<key>blueStr1</key>
+			<string>战役模式</string>
+			<key>blueStr2</key>
+			<string>英雄模式</string>
+			<key>blueStr3</key>
+			<string>钢铁模式</string>
+		</dict>
+	</array>
+</plist>

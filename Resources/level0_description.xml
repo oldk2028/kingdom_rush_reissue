@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+    <array>
+        <dict>
+            <key>id</key>
+            <string>0</string>
+            <key>blueStrTop</key>
+            <string>锤头要塞</string>
+            <key>blackStr1</key>
+            <string>崇高的战士！
+
+边境要塞已经发出警报，沙漠中的掠夺者正向城墙逼近。
+
+守住第一道防线，让士兵们重新找回信心。</string>
+            <key>blackStr2</key>
+            <string>用你卓越的能力去挑战敌人最精良的部队！</string>
+            <key>blackStr3</key>
+            <string>无穷无尽的敌人，钢铁模式将会测试你的耐久能力。</string>
+            <key>blueStr1</key>
+            <string>战役模式</string>
+            <key>blueStr2</key>
+            <string>英雄模式</string>
+            <key>blueStr3</key>
+            <string>钢铁模式</string>
+        </dict>
+    </array>
+</plist>

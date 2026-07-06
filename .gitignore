@@ -1,0 +1,65 @@
+# Compiled files
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+*.app
+
+# Qt generated files
+moc_*.cpp
+moc_*.h
+ui_*.h
+qrc_*.cpp
+*.moc
+*.qm
+*.prl
+*.debug
+Makefile*
+.qmake.cache
+.qmake.stash
+
+# Build directories
+build*/
+build-*/
+*-build/
+
+# Qt Creator
+*.pro.user
+*.pro.user.*
+
+# CMake (if used)
+CMakeLists.txt.user*
+cmake-build-*/
+
+# Visual Studio
+*.sln
+*.suo
+*.vcproj
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.opensdf
+*.sdf
+*.db
+*.ilk
+*.pdb
+
+# VSCode
+.vscode/
+
+# CLion / IDEA
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Editor backups
+*~
+*.swp
+*.orig
+*.rej

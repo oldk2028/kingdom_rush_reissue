@@ -1,0 +1,282 @@
+cmake_minimum_required(VERSION 3.16)
+
+project(kingdon_rush VERSION 0.1 LANGUAGES CXX)
+
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+set(CMAKE_AUTORCC ON)
+
+find_package(Qt6 REQUIRED COMPONENTS Widgets Xml Multimedia)
+
+qt_standard_project_setup(REQUIRES 6.10)
+
+qt_add_executable(kingdon_rush
+    main.cpp
+
+    Data/GameManager.h
+    Data/GameManager.cpp
+    Data/SpriteFrameCache.h
+    Data/SpriteFrameCache.cpp
+    Data/AnimationManager.h
+    Data/AnimationManager.cpp
+    Data/SoundManager.h
+    Data/SoundManager.cpp
+    Data/SaveManager.h
+    Data/SaveManager.cpp
+
+    Scene/SceneScreen.h
+    Scene/SceneScreen.cpp
+    Scene/SceneLayout.h
+    Scene/SceneLayout.cpp
+    Scene/WelcomeScene.h
+    Scene/WelcomeScene.cpp
+    Scene/GameView.h
+    Scene/GameView.cpp
+    Scene/ChooseDifficulty.h
+    Scene/ChooseDifficulty.cpp
+    Scene/GameScene.h
+    Scene/GameScene.cpp
+    Scene/Victory.h
+    Scene/Victory.cpp
+    Scene/Failure.h
+    Scene/Failure.cpp
+    Scene/SceneManager.h
+    Scene/SceneManager.cpp
+
+    Map/BaseMap.h
+    Map/BaseMap.cpp
+    Map/LevelDataLoader.h
+    Map/LevelDataLoader.cpp
+    Map/Level0.h
+    Map/Level0.cpp
+    Map/Level1.h
+    Map/Level1.cpp
+    Map/Level2.h
+    Map/Level2.cpp
+    Map/Level3.h
+    Map/Level3.cpp
+    Map/Level4.h
+    Map/Level4.cpp
+    Map/Level5.h
+    Map/Level5.cpp
+    Map/Level6.h
+    Map/Level6.cpp
+    Map/Level7.h
+    Map/Level7.cpp
+    Map/Level8.h
+    Map/Level8.cpp
+    Map/Level9.h
+    Map/Level9.cpp
+    Map/Level10.h
+    Map/Level10.cpp
+    Map/Level11.h
+    Map/Level11.cpp
+    Map/Level12.h
+    Map/Level12.cpp
+    Map/Level13.h
+    Map/Level13.cpp
+
+    Tower/Terrain.h
+    Tower/Terrain.cpp
+    Tower/BaseTower.h
+    Tower/BaseTower.cpp
+    Tower/ArrowTower/BaseArrowTower.h
+    Tower/ArrowTower/BaseArrowTower.cpp
+    Tower/ArrowTower/ArcherTowerLv1.h
+    Tower/ArrowTower/ArcherTowerLv1.cpp
+    Tower/ArrowTower/ArcherTowerLv2.h
+    Tower/ArrowTower/ArcherTowerLv2.cpp
+    Tower/ArrowTower/ArcherTowerLv3.h
+    Tower/ArrowTower/ArcherTowerLv3.cpp
+    Tower/MageTower/BaseMageTower.h
+    Tower/MageTower/BaseMageTower.cpp
+    Tower/MageTower/MageTowerLv1.h
+    Tower/MageTower/MageTowerLv1.cpp
+    Tower/MageTower/MageTowerLv2.h
+    Tower/MageTower/MageTowerLv2.cpp
+    Tower/MageTower/MageTowerLv3.h
+    Tower/MageTower/MageTowerLv3.cpp
+    Tower/ArtilleryTower/BaseArtilleryTower.h
+    Tower/ArtilleryTower/BaseArtilleryTower.cpp
+    Tower/ArtilleryTower/ArtilleryTowerLv1.h
+    Tower/ArtilleryTower/ArtilleryTowerLv1.cpp
+    Tower/ArtilleryTower/ArtilleryTowerLv2.h
+    Tower/ArtilleryTower/ArtilleryTowerLv2.cpp
+    Tower/ArtilleryTower/ArtilleryTowerLv3.h
+    Tower/ArtilleryTower/ArtilleryTowerLv3.cpp
+    Tower/BarracksTower/BaseBarracksTower.h
+    Tower/BarracksTower/BaseBarracksTower.cpp
+    Tower/BarracksTower/BarracksTowerLv1.h
+    Tower/BarracksTower/BarracksTowerLv1.cpp
+    Tower/BarracksTower/BarracksTowerLv2.h
+    Tower/BarracksTower/BarracksTowerLv2.cpp
+    Tower/BarracksTower/BarracksTowerLv3.h
+    Tower/BarracksTower/BarracksTowerLv3.cpp
+    Tower/AdvancedTower/AdvancedTowerVisuals.h
+    Tower/AdvancedTower/AdvancedTowerVisuals.cpp
+    Tower/AdvancedTower/CrossbowHunterTower.h
+    Tower/AdvancedTower/CrossbowHunterTower.cpp
+    Tower/AdvancedTower/TotemTower.h
+    Tower/AdvancedTower/TotemTower.cpp
+    Tower/AdvancedTower/NecromancerTower.h
+    Tower/AdvancedTower/NecromancerTower.cpp
+    Tower/AdvancedTower/ArchMageTower.h
+    Tower/AdvancedTower/ArchMageTower.cpp
+    Tower/AdvancedTower/EarthquakeTower.h
+    Tower/AdvancedTower/EarthquakeTower.cpp
+    Tower/AdvancedTower/MechsTower.h
+    Tower/AdvancedTower/MechsTower.cpp
+    Tower/AdvancedTower/AssassinTower.h
+    Tower/AdvancedTower/AssassinTower.cpp
+    Tower/AdvancedTower/TemplarTower.h
+    Tower/AdvancedTower/TemplarTower.cpp
+
+    Soldier/BaseSoldier.h
+    Soldier/BaseSoldier.cpp
+    Soldier/BarrackSoldier.h
+    Soldier/BarrackSoldier.cpp
+    Soldier/ReinforceSoldier.h
+    Soldier/ReinforceSoldier.cpp
+    Soldier/Skeleton.h
+    Soldier/Skeleton.cpp
+    Soldier/DeathKnight.h
+    Soldier/DeathKnight.cpp
+    Soldier/Mecha.h
+    Soldier/Mecha.cpp
+
+    Monster/BaseMonster.h
+    Monster/BaseMonster.cpp
+    Monster/DesertEnemy.h
+    Monster/DesertEnemy.cpp
+    Monster/Raider.h
+    Monster/Raider.cpp
+    Monster/Immortal.h
+    Monster/Immortal.cpp
+    Monster/WaspQueen.h
+    Monster/WaspQueen.cpp
+    Monster/Tremor.h
+    Monster/Tremor.cpp
+    Monster/Munra.h
+    Monster/Munra.cpp
+    Monster/BossEfreeti.h
+    Monster/BossEfreeti.cpp
+    Monster/Efreeti.h
+    Monster/Efreeti.cpp
+    Monster/Thug.h
+    Monster/Thug.cpp
+    Monster/Wolf.h
+    Monster/Wolf.cpp
+    Monster/Fallen.h
+    Monster/Fallen.cpp
+    Monster/WaspHornet.h
+    Monster/WaspHornet.cpp
+    Monster/Scorpion.h
+    Monster/Scorpion.cpp
+    Monster/Executioner.h
+    Monster/Executioner.cpp
+    Monster/Canibal.h
+    Monster/Canibal.cpp
+    Monster/Gorilla.h
+    Monster/Gorilla.cpp
+    Monster/Hunter.h
+    Monster/Hunter.cpp
+    Monster/Priest.h
+    Monster/Priest.cpp
+    Monster/Shaman.h
+    Monster/Shaman.cpp
+    Monster/Shield.h
+    Monster/Shield.cpp
+    Monster/WingRider.h
+    Monster/WingRider.cpp
+    Monster/BossCanibal.h
+    Monster/BossCanibal.cpp
+    Monster/CanibalOffspring.h
+    Monster/CanibalOffspring.cpp
+    Monster/JungleEnemy.h
+    Monster/JungleEnemy.cpp
+    Monster/Blazefang.h
+    Monster/Blazefang.cpp
+    Monster/Broodguard.h
+    Monster/Broodguard.cpp
+    Monster/Elite.h
+    Monster/Elite.cpp
+    Monster/Myrmidon.h
+    Monster/Myrmidon.cpp
+    Monster/Nightscale.h
+    Monster/Nightscale.cpp
+    Monster/Quetzal.h
+    Monster/Quetzal.cpp
+
+    Bullet/Bullet.h
+    Bullet/Bullet.cpp
+    Bullet/Arrow.h
+    Bullet/Arrow.cpp
+    Bullet/MageBolt.h
+    Bullet/MageBolt.cpp
+    Bullet/NecrBolt.h
+    Bullet/NecrBolt.cpp
+    Bullet/ArchMageBolt.h
+    Bullet/ArchMageBolt.cpp
+    Bullet/Twister.h
+    Bullet/Twister.cpp
+    Bullet/Bomb.h
+    Bullet/Bomb.cpp
+    Bullet/MechaBomb.h
+    Bullet/MechaBomb.cpp
+    Bullet/Missile.h
+    Bullet/Missile.cpp
+    Bullet/MechaOil.h
+    Bullet/MechaOil.cpp
+    Bullet/EarthquakeSmoke.h
+    Bullet/EarthquakeSmoke.cpp
+    Bullet/Lava.h
+    Bullet/Lava.cpp
+    Bullet/Drill.h
+    Bullet/Drill.cpp
+    Bullet/FireBall.h
+    Bullet/FireBall.cpp
+    Bullet/TotemAxe.h
+    Bullet/TotemAxe.cpp
+    Bullet/RedTotem.h
+    Bullet/RedTotem.cpp
+    Bullet/VioletTotem.h
+    Bullet/VioletTotem.cpp
+
+    Sprite/BuildProgressItem.h
+    Sprite/BuildProgressItem.cpp
+    Sprite/EffectAnimationItem.h
+    Sprite/EffectAnimationItem.cpp
+    Sprite/WaveFlag.h
+    Sprite/WaveFlag.cpp
+    Sprite/TowerIcon/BaseBuildIcon.h
+    Sprite/TowerIcon/BaseBuildIcon.cpp
+    Sprite/TowerIcon/SellIcon.h
+    Sprite/TowerIcon/SellIcon.cpp
+    Sprite/UpdateIcon.h
+    Sprite/UpdateIcon.cpp
+
+    Layer/Menu/TowerPanleLayer.h
+    Layer/Menu/TowerPanleLayer.cpp
+    Layer/Menu/UpdatePanleLayer.h
+    Layer/Menu/UpdatePanleLayer.cpp
+
+    Resources/Resources.qrc
+)
+
+target_include_directories(kingdon_rush
+    PRIVATE
+        ${CMAKE_CURRENT_SOURCE_DIR}
+)
+
+target_link_libraries(kingdon_rush
+    PRIVATE
+        Qt6::Core
+        Qt6::Gui
+        Qt6::Widgets
+        Qt6::Xml
+        Qt6::Multimedia
+)
+
+set_target_properties(kingdon_rush PROPERTIES
+    WIN32_EXECUTABLE TRUE
+)

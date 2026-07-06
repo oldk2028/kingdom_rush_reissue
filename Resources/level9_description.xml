@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+    <array>
+        <dict>
+            <key>id</key>
+            <string>0</string>
+            <key>blueStrTop</key>
+            <string>食人族领地</string>
+            <key>blackStr1</key>
+            <string>丛林深处的食人族部落已经集结。
+
+他们会从密林和山道同时发起进攻，普通战术已经不够，必须依靠完整的防御体系守住最后的丛林通道。</string>
+            <key>blackStr2</key>
+            <string>用你卓越的能力去挑战敌人最精良的部队！</string>
+            <key>blackStr3</key>
+            <string>无穷无尽的敌人，钢铁模式将会测试你的耐久能力。</string>
+            <key>blueStr1</key>
+            <string>战役模式</string>
+            <key>blueStr2</key>
+            <string>英雄模式</string>
+            <key>blueStr3</key>
+            <string>钢铁模式</string>
+        </dict>
+    </array>
+</plist>
